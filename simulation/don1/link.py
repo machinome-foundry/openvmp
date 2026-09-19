@@ -1,6 +1,6 @@
 """A blueprint assembly file as one assembly node."""
 
-from solid_node.node import AssemblyNode
+from machinome.node import AssemblyNode
 
 from simulation.don1 import blueprints
 from simulation.don1.parts import part_node

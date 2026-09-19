@@ -3,8 +3,8 @@
 import os
 
 import cadquery as cq
-from solid_node.node import CadQueryNode
-from solid_node.node.adapters.step import solids_from_faces
+from machinome.node import CadQueryNode
+from machinome.node.adapters.step import solids_from_faces
 
 from simulation.don1 import catalogue, materials
 

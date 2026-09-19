@@ -9,7 +9,7 @@ about which axes, driven by what -- is written in ``robot.py``.
 
 A location is ``[[x, y, z], [ax, ay, az], angle]``: the part is turned by
 ``angle`` degrees about the axis through its own origin, then carried to
-``[x, y, z]`` -- exactly a solid-node ``rotate`` followed by a
+``[x, y, z]`` -- exactly a machinome ``rotate`` followed by a
 ``translate``.  Nested unnamed groups compose the same way, and a nested
 ``assembly`` is another ``.assy`` file with its own parameters.
 """

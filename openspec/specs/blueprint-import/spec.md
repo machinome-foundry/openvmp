@@ -50,7 +50,7 @@ replacing a part file rebuilds the affected artifacts on the next build.
 
 #### Scenario: Touching a blueprint
 - **WHEN** an `.assy` file's modification time changes after a build
-- **THEN** the next `solid build` rebuilds the robot rather than reporting it current
+- **THEN** the next `machinome build` rebuilds the robot rather than reporting it current
 
 ### Requirement: Parts are coloured by material
 Every part SHALL carry a colour from a material table keyed by the part

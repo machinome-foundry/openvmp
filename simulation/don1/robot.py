@@ -12,10 +12,10 @@ hand-turned in ``simulate()`` at their ratios, reading the joints' own
 coordinates.
 """
 
-from solid_node.node import AssemblyNode
-from solid_node.motion.joints import Revolute
-from solid_node.parameters import Count
-from solid_node.simulation import Driver, Instruction
+from machinome.node import AssemblyNode
+from machinome.motion.joints import Revolute
+from machinome.parameters import Count
+from machinome.simulation import Driver, Instruction
 
 from simulation.don1.link import Link, axis_of, spin
 

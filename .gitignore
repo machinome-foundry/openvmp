@@ -6,7 +6,7 @@ build/
 __pycache__
 
 
-# solid-node simulations (see pyproject.toml)
+# machinome simulations (see pyproject.toml)
 _build*/
 .env
 snapshot*.png

@@ -17,8 +17,8 @@ import math
 
 import numpy as np
 import trimesh
-from solid_node.simulation import ScenarioTest
-from solid_node.test import TestCase
+from machinome.simulation import ScenarioTest
+from machinome.test import TestCase
 
 from simulation.don1 import clearance
 from simulation.don1.link import Link

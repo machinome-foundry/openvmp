@@ -121,7 +121,7 @@ See the following documents for more info:
 
 ## Simulation
 
-`simulation/` holds solid-node models of the robots, one per robot, a
+`simulation/` holds machinome models of the robots, one per robot, a
 thin layer over the PartCAD blueprints in `openvmp-models/` (cloned
 beside it): every part sits where the `.assy` files put it, and the layer
 adds only what those files have no notation for — which links move, about
@@ -129,12 +129,12 @@ which axes, driven by what — plus the poses the robot takes. The first
 model is Don1, at `simulation/don1/`; the project manifest is
 `pyproject.toml` at the repository root.
 
-    pip install "solid-node[viewer]"                     # or the workspace venv
+    pip install "machinome[viewer]"                     # or the workspace venv
     python -m simulation.don1.catalogue fetch            # the vendor STEP files, once
-    solid build                                          # publish the model
-    solid develop                                        # the live viewer
-    solid test --faceted simulation/don1/robot.py        # the contracts
-    solid test --exact simulation/don1/robot.py          # the certified run
+    machinome build                                          # publish the model
+    machinome develop                                        # the live viewer
+    machinome test --faceted simulation/don1/robot.py        # the contracts
+    machinome test --exact simulation/don1/robot.py          # the certified run
 
 The catalogue parts come from the same PartCAD index packages the
 blueprints import, as their STEP files, pinned by commit in
@@ -151,7 +151,7 @@ hips rolled so that level wheels press floor and ceiling), `TurnLeft`,
 including what the blueprint gets wrong and what the framework cannot
 yet check, is under `openspec/`.
 
-Don1 moves on solid-node's motion layer
+Don1 moves on machinome's motion layer
 (`openspec/changes/move-onto-motion/`): seven joints — the two ends'
 `yaw`, each hip's `roll`, each leg's `turn`, each foot's `knee`, each
 wheel's `spin`, each camera's `pan` and each camera arm's `tilt` — one
