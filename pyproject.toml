@@ -8,4 +8,4 @@ model = "don1"
 don1 = "simulation.don1.robot:Don1"
 
 [tool.machinome-studio]
-profile = "builder"
+profile = "openspec-builder"
