@@ -12,7 +12,7 @@ hand-turned in ``simulate()`` at their ratios, reading the joints' own
 coordinates.
 """
 
-from machinome.node import AssemblyNode
+from machinome.node.assembly import AssemblyNode
 from machinome.motion.joints import Revolute
 from machinome.parameters import Count
 from machinome.simulation import Driver, Instruction

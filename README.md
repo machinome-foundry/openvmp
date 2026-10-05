@@ -133,8 +133,8 @@ model is Don1, at `simulation/don1/`; the project manifest is
     python -m simulation.don1.catalogue fetch            # the vendor STEP files, once
     machinome build                                          # publish the model
     machinome develop                                        # the live viewer
-    machinome test --faceted simulation/don1/robot.py        # the contracts
-    machinome test --exact simulation/don1/robot.py          # the certified run
+    machinome test --mesh simulation/don1/robot.py        # the contracts
+    machinome test --brep simulation/don1/robot.py          # the certified run
 
 The catalogue parts come from the same PartCAD index packages the
 blueprints import, as their STEP files, pinned by commit in
